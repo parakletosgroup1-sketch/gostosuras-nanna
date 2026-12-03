@@ -685,6 +685,9 @@ src="https://www.facebook.com/tr?id=1847645076274081&ev=PageView&noscript=1"
 .hero-plan-cta a:hover{filter:brightness(1.06)}
 .hero-plan-cta svg{flex:none}
 .hero-plan-cta small{margin:0;color:#5b4050;font-size:12px;font-weight:600;line-height:1.35}
+.hero-plan-cta a{animation:heroPlanPulse 1.8s ease-in-out infinite}
+@keyframes heroPlanPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+@media(prefers-reduced-motion:reduce){.hero-plan-cta a{animation:none}}
 @keyframes heroPlanRing{0%,100%{opacity:.65}50%{opacity:.95}}
 @media(prefers-reduced-motion:reduce){.hero-plan-cta a::after{animation:none;opacity:.55}}
 </style>
